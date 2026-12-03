@@ -21,7 +21,7 @@ PokeClip은 방송 중 시청자 채팅을 **실시간 반응 투표**로 읽어
 
 | | 이름 | 역할 | 맡은 영역 |
 |:---:|:---|:---|:---|
-| <img src="https://github.com/xodbs1021.png" width="56" alt="김태윤"> | **김태윤**<br>[@xodbs1021](https://github.com/xodbs1021) | **팀장 · 인프라 · 미디어** | Media Origin(SRT 수신 · LL-HLS · 녹화)<br>AWS 인프라(Terraform) · 배포 파이프라인 |
+| <img src="https://github.com/xodbs1021.png" width="56" alt="김태윤"> | **김태윤**<br>[@xodbs1021](https://github.com/xodbs1021) | **인프라 · 미디어** | Media Origin(SRT 수신 · LL-HLS · 녹화)<br>AWS 인프라(Terraform) · 배포 파이프라인 |
 | <img src="https://github.com/jaehwan-space.png" width="56" alt="김재환"> | **김재환**<br>[@jaehwan-space](https://github.com/jaehwan-space) | **프론트엔드 · 디자인** | 웹 대시보드 · 편집기 디자인 · 랜딩<br>OBS 플러그인 · AI 자막 |
 | <img src="https://github.com/kth4778.png" width="56" alt="김태현"> | **김태현**<br>[@kth4778](https://github.com/kth4778) | **백엔드** | 서버 4개(로그인 · 클립 · 채팅 수집 · 판별)<br>렌더 · 업로드 일꾼 · 웹 서버 연동 |
 
